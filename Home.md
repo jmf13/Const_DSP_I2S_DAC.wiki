@@ -6,3 +6,8 @@ Welcome to the Const_DSP_I2S_DAC wiki!
 * X-CUBE-AUDIO-F7 ??
 
 # Reference documents
+
+# Reference projects 
+* [http://www.henryaudio.com/open-source.php](Henry Audio)
+* [Pavouk's audio widget USB to I2S](http://www.pavouk.org/hw/audiosystem20/en_at32uc3a3256usbi2s.html)
+* [Roman Async USB on stm32](http://we.easyelectronics.ru/electro-and-pc/asinhronnoe-usb-audio-na-stm32.html)
