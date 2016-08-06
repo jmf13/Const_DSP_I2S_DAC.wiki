@@ -1,6 +1,7 @@
 Introduction Scope of project
 Stm32 and Nucleo
-Including the STA350 shield + microphones if any ?
+* Including the STA350 shield
+* microphones if any ?
 * Why stm32 and Nucleo boards are interesting
 * Audioweaver case
 Libraries related to Audio
