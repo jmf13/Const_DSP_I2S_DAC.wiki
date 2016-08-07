@@ -11,7 +11,7 @@ Toolchain
 * Options (GCC, commercials, OpenStm32, ARM plugin for Eclipse)
 * REX
 * Setting up OpenStm32 toolchain
-* Start a project from a template 
+*  [Start a project from a template](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/Start-a-OpenStm32-project-from-a-template-example)
 Reference documentation
 Interfacing hardware
 * SPDIF output
