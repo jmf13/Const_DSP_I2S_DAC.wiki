@@ -11,6 +11,7 @@ Toolchain
 * Options (GCC, commercials, OpenStm32, ARM plugin for Eclipse)
 * REX
 * Setting up OpenStm32 toolchain
+* Start a project from a template 
 Reference documentation
 Interfacing hardware
 * SPDIF output
