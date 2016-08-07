@@ -1,4 +1,4 @@
-Introduction Scope of project
+[Introduction Scope of project](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki)
 Stm32 and Nucleo
 * Including the STA350 shield
 * microphones if any ?
