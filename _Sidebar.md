@@ -5,7 +5,7 @@ Stm32 and Nucleo
 * Why stm32 and Nucleo boards are interesting
 * Audioweaver case
 
-To learn before or during
+[To learn before or during](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/_new)
 Libraries related to Audio
 Libraries architecture
 
