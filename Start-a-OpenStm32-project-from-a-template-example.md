@@ -6,5 +6,6 @@
     + Update the names of the users files folder in <link> <name>User_Folder/User/main.c</name>
 * Import your new project, using as an example the information in [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation)
 * Update the links to the include headers in Project Properties: C/C++ General>Paths and Symbols>Includes tab>GNU C
+* Update the links to the libraries in Project Properties: C/C++ General>Paths and Symbols> tab Library Paths
 * Build your project
 * Create a debug configuration according to [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation). I use the "Manual spec" option with ST-LinkV2 and SWD
