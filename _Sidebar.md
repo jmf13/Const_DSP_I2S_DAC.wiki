@@ -6,9 +6,10 @@ Stm32 and Nucleo
 * Audioweaver case
 
 [To learn before or during](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/_new)
-Libraries related to Audio
-Libraries architecture
 
+Libraries related to Audio
+
+Libraries architecture
 * AL, BSP, CMSIS, Audio libraries, USB Audio,
 
 Toolchain
@@ -18,6 +19,7 @@ Toolchain
 *  [Start a project from a template](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/Start-a-OpenStm32-project-from-a-template-example)
 
 Reference documentation
+
 Interfacing hardware
 * SPDIF output
 * External Clock
