@@ -1,0 +1,5 @@
+* create your new project folder in your workspace
+* copy the template project folder, including src, inc and OpenStm32 data, inside that folder
+* Edit in the .project file the <name>Name_of_your_project</name> field. Update also the path to the source files in that same .project file. I start to believe that using full path information instead of relative ones is easier and less risky to control the end result.
+* Import your new project, using as an example the information in [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation)
+* Update the links to the include headers in Project Properties: C/C++ General>Paths and Symbols>Includes tab>GNU C
