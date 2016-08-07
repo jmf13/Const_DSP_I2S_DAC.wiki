@@ -6,7 +6,7 @@ Stm32 and Nucleo
 * Audioweaver case
 Libraries related to Audio
 Libraries architecture
-AL, BSP, CMSIS, Audio libraries, USB Audio,
+* AL, BSP, CMSIS, Audio libraries, USB Audio,
 Toolchain
 * Options (GCC, commercials, OpenStm32, ARM plugin for Eclipse)
 * REX
