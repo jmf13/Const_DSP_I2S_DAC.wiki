@@ -15,12 +15,15 @@ Toolchain
 * REX
 * Setting up OpenStm32 toolchain
 *  [Start a project from a template](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/Start-a-OpenStm32-project-from-a-template-example)
+
 Reference documentation
 Interfacing hardware
 * SPDIF output
 * External Clock
 * Audio Shield ????: SPDIF in, SPDIF out, I2S out, external clocks, Isolators….
+
 Audio projects with stm32
+
 Links
 
  
