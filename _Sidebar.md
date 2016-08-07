@@ -5,6 +5,7 @@ Stm32 and Nucleo
 * Why stm32 and Nucleo boards are interesting
 * Audioweaver case
 
+To learn before or during
 Libraries related to Audio
 Libraries architecture
 
