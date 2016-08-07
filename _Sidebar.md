@@ -4,9 +4,12 @@ Stm32 and Nucleo
 * microphones if any ?
 * Why stm32 and Nucleo boards are interesting
 * Audioweaver case
+
 Libraries related to Audio
 Libraries architecture
+
 * AL, BSP, CMSIS, Audio libraries, USB Audio,
+
 Toolchain
 * Options (GCC, commercials, OpenStm32, ARM plugin for Eclipse)
 * REX
