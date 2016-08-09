@@ -10,5 +10,6 @@
 * in C/C++ Build, modify tab Refresh Policy to point to the right project
 * Build your project
 * Create a debug configuration according to [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation). I use the "Manual spec" option with ST-LinkV2 and SWD
+* clean project and rebuild project
 
 Note: in Cube examples, there is a Doc folder aside of the sources. There qre some links in the projects to this folder. It may be that not having the link OK can cause alarm messages when launching debugging
