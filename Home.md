@@ -13,6 +13,9 @@ Welcome to the Const_DSP_I2S_DAC wiki!
 * [Pavouk's audio widget USB to I2S](http://www.pavouk.org/hw/audiosystem20/en_at32uc3a3256usbi2s.html)
 * [Roman Async USB on stm32](http://we.easyelectronics.ru/electro-and-pc/asinhronnoe-usb-audio-na-stm32.html)
 
+# pitfalls
+Variables that are modified in interrupt routines must be volatile, or it seems that the compiler performs optimizations that prevent the correct evaluation of conditions.
+
 # Miscellaneous
 * [Ring buffer example 1](http://www.embedded.com/electronics-blogs/embedded-round-table/4419407/3/The-ring-buffer)
 * [Ring buffer example 2](http://c.learncodethehardway.org/book/ex44.html)
