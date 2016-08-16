@@ -21,7 +21,7 @@ Toolchain
 Reference documentation
 
 Interfacing hardware
-* SPDIF output
+* [SPDIF output](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/_new)
 * External Clock
 * Audio Shield ????: SPDIF in, SPDIF out, I2S out, external clocks, Isolators….
 
