@@ -16,6 +16,10 @@ Welcome to the Const_DSP_I2S_DAC wiki!
 # Pitfalls
 Variables that are modified in interrupt routines must be volatile, or it seems that the compiler performs optimizations that prevent the correct evaluation of conditions.
 
+# Modified files for Async USB:
+usbd_audio.c this is the core file for the job
+usbd_conf.c for activating the SOF event
+
 # Miscellaneous
 * [Ring buffer example 1](http://www.embedded.com/electronics-blogs/embedded-round-table/4419407/3/The-ring-buffer)
 * [Ring buffer example 2](http://c.learncodethehardway.org/book/ex44.html)
