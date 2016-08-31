@@ -27,6 +27,8 @@ Interfacing hardware
 
 Audio projects with stm32
 
+Async USB inspiration
+
 Links
 
  
