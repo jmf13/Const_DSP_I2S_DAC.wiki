@@ -27,7 +27,7 @@ Interfacing hardware
 
 Audio projects with stm32
 
-Async USB inspiration
+[Async USB inspiration](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/Async-USB-inspiration)
 
 Links
 
