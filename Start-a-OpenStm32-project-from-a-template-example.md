@@ -7,6 +7,7 @@
 * Import your new project, using as an example the information in [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation)
 * Update the links to the include headers in Project Properties: C/C++ General>Paths and Symbols>Includes tab>GNU C
 * Update the links to the libraries in Project Properties: C/C++ General>Paths and Symbols> tab Library Paths
+* Check the Resource>Linked resources>Linked resources tab
 * in C/C++ Build, modify tab Refresh Policy to point to the right project
 * Build your project
 * Create a debug configuration according to [Importing a STCubeMX generated project](http://www.openstm32.org/Importing+a+STCubeMX+generated+project?structure=Documentation). I use the "Manual spec" option with ST-LinkV2 and SWD
