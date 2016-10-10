@@ -13,7 +13,7 @@
 * [odd/even bit in assynchronous](https://my.st.com/public/STe2ecommunities/mcu/Lists/cortex_mx_stm32/Flat.aspx?RootFolder=/public/STe2ecommunities/mcu/Lists/cortex_mx_stm32/oddeven%20bit%20in%20assynchronous&currentviews=86#DisplayLink69529)
 * [Cube USB lib not suitable for important feature: USB Async audio](https://my.st.com/public/STe2ecommunities/mcu/Lists/STM32Java/Flat.aspx?RootFolder=https%3a%2f%2fmy%2est%2ecom%2fpublic%2fSTe2ecommunities%2fmcu%2fLists%2fSTM32Java%2fCube%20USB%20lib%20not%20suitable%20for%20important%20feature%20USB%20Async%20audio&FolderCTID=0x01200200770978C69A1141439FE559EB459D758000F9A0E3A95BA69146A17C2E80209ADC21&currentviews=35)
 
-Other items:
+# Other items:
 * in Pause, Foobar streams zeros => silence
 * it is not clear the behaviour when the player stops to play music: no frames?
 
