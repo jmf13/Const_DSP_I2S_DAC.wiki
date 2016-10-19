@@ -14,7 +14,9 @@ Welcome to the Const_DSP_I2S_DAC wiki!
 * [Roman Async USB on stm32](http://we.easyelectronics.ru/electro-and-pc/asinhronnoe-usb-audio-na-stm32.html)
 
 # Pitfalls
-Variables that are modified in interrupt routines must be volatile, or it seems that the compiler performs optimizations that prevent the correct evaluation of conditions.
+
+* the priority of the Tick_INT in stm32f4xx_hal_conf.h must be 0, and not 0x0F
+* Variables that are modified in interrupt routines must be volatile, or it seems that the compiler performs optimizations that prevent the correct evaluation of conditions.
 
 # Modified files for Async USB:
 usbd_audio.c this is the core file for the job
