@@ -2,7 +2,7 @@
 Stm32 and Nucleo
 * Including the STA350 shield
 * microphones if any ?
-* Why stm32 and Nucleo boards are interesting
+* [Why stm32 and Nucleo boards are interesting](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/Why-Stm32-is-interesting)
 * Audioweaver case
 
 [To learn before or during](https://github.com/jmf13/Const_DSP_I2S_DAC/wiki/To-Learn-Before-or-during)
