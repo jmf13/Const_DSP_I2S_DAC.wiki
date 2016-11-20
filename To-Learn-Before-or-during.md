@@ -5,6 +5,9 @@
 [Mastering Stm32](https://leanpub.com/mastering-stm32)
 
 
+Blog on Stm32:
+*[http://embedded.fm](http://embedded.fm/blog/?author=56b8dd4360b5e9ab3bbfc486): a serie of blogs on Stm32 and stm32F4 discovery
+
 # Debug features to look at:
 Semihosting:
 *http://www.carminenoviello.com/2015/01/16/setting-gcceclipse-toolchain-stm32nucleo-part-iii/
