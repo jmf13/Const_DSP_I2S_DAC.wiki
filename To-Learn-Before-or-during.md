@@ -5,15 +5,15 @@
 [Mastering Stm32](https://leanpub.com/mastering-stm32)
 
 
-Blog on Stm32:
+# Blog on Stm32:
 *[http://embedded.fm](http://embedded.fm/blog/?author=56b8dd4360b5e9ab3bbfc486): a serie of blogs on Stm32 and stm32F4 discovery
 
 # Debug features to look at:
 Semihosting:
-*http://www.carminenoviello.com/2015/01/16/setting-gcceclipse-toolchain-stm32nucleo-part-iii/
-*http://bgamari.github.io/posts/2014-10-31-semihosting.html
-*http://www.openstm32.org/forumthread164
-*http://electronics.stackexchange.com/questions/149387/how-do-i-print-debug-messages-to-gdb-console-with-stm32-discovery-board-using-gd
+* http://www.carminenoviello.com/2015/01/16/setting-gcceclipse-toolchain-stm32nucleo-part-iii/
+* http://bgamari.github.io/posts/2014-10-31-semihosting.html
+* http://www.openstm32.org/forumthread164
+* http://electronics.stackexchange.com/questions/149387/how-do-i-print-debug-messages-to-gdb-console-with-stm32-discovery-board-using-gd
 
 STMstudio to look at varibles during execution:
 * http://www.st.com/en/development-tools/stm-studio-stm32.html
