@@ -1,0 +1,3 @@
+Threads related to debugging:
+* [EEVblog stm32 SAI / SPDIF_TX issue](http://www.eevblog.com/forum/microcontrollers/stm32-sai-spdif_tx-issue/msg1074710/#msg1074710)
+* [ST Glitches with SAI/SPDIF. Different behaviour on L/R channels](https://my.st.com/public/STe2ecommunities/mcu/Lists/cortex_mx_stm32/Flat.aspx?RootFolder=%2fpublic%2fSTe2ecommunities%2fmcu%2fLists%2fcortex%5fmx%5fstm32%2fGlitches%20with%20SAISPDIF%2e%20Different%20behaviour%20on%20LR%20channels&FolderCTID=0x01200200770978C69A1141439FE559EB459D7580009C4E14902C3CDE46A77F0FFD06506F5B&TopicsView=https%3A%2F%2Fmy%2Est%2Ecom%2Fpublic%2FSTe2ecommunities%2Fmcu%2FLists%2Fcortex%5Fmx%5Fstm32%2FAllItems%2Easpx&currentviews=0)
